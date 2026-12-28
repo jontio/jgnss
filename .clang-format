@@ -1,0 +1,15 @@
+BasedOnStyle: GNU
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 80
+BreakBeforeBraces: Allman
+# AllowShortIfStatementsOnASingleLine: false
+ReflowComments: false
+SpaceBeforeParens: ControlStatements
+MaxEmptyLinesToKeep: 2
+
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortBlocksOnASingleLine: Never

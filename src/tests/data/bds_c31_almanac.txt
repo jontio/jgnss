@@ -1,0 +1,15 @@
+******** Week 2446 almanac for PRN-31 ********
+ID:                         31
+Health:                     000
+Eccentricity:               7.4768066406E-04
+Time of Applicability(s):  360448.0000
+Orbital Inclination(rad):   0.9388345917
+Rate of Right Ascen(r/s):  -6.9488608765E-09
+SQRT(A)  (m 1/2):           5282.625000
+Right Ascen at Week(rad):   -2.2146847625E+00
+Argument of Perigee(rad):   0.8508799683
+Mean Anom(rad):            -1.7019516842E+00
+Af0(s):                    6.5517425537E-04
+Af1(s/s):                  -7.2759576142E-12
+week:                        2446
+

@@ -1,0 +1,3 @@
+// the Windows program's own icon: Explorer's, the taskbar's when it's pinned.
+// Qt gives its windows the icon of this name too when they set none
+IDI_ICON1 ICON "jgnss.ico"

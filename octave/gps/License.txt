@@ -1,0 +1,1 @@
+License GNU GPLv3 for anything not already mentioning a license

@@ -1,0 +1,41 @@
+The icons in this folder (16x16, 22x22, 32x32, 48x48) are from KDE's Oxygen
+icon theme (https://invent.kde.org/frameworks/oxygen-icons), copied from
+Ubuntu's oxygen-icon-theme package (6.1.0) unchanged.
+arrow-down, arrow-up, draw-path, edit-delete, flag-blue, flag-green, go-jump,
+go-next, go-previous, list-add, measure and network-wireless-connected-100
+(which has no 16x16) were added on 1 December 2026 from Ubuntu 22.04's
+package (5.92.0), also unchanged.
+
+Copyright: 2007, David Miller <miller@oxygen-icons.org>
+           2007, David Vignoni <david@icon-king.com>
+           2007, Johann Ollivier Lapeyre <johann@oxygen-icons.org>
+           2007, Kenneth Wimer <kwwii@bootsplash.org>
+           2007, Nuno Pinheiro <nuno@oxygen-icons.org>
+           2007, Riccardo Iaconelli <riccardo@oxygen-icons.org>
+License: LGPL-3.0-or-later
+
+From the package's copyright file:
+
+ The GNU Lesser General Public License or LGPL is written for software
+ libraries in the first place. We expressly want the LGPL to be valid for
+ this artwork library too.
+
+ KDE Oxygen theme icons is a special kind of software library, it is an
+ artwork library, it's elements can be used in a Graphical User Interface,
+ or GUI.
+
+ Source code, for this library means:
+  - where they exist, SVG;
+  - otherwise, if applicable, the multi-layered formats xcf or psd, or
+    otherwise png.
+
+ The LGPL in some sections obliges you to make the files carry notices.
+ With images this is in some cases impossible or hardly useful.
+
+ With this library a notice is placed at a prominent place in the
+ directory containing the elements. You may follow this practice.
+
+ The exception in section 5 of the GNU Lesser General Public License
+ covers the use of elements of this art library in a GUI.
+
+The LGPL 3.0 is at https://www.gnu.org/licenses/lgpl-3.0.html

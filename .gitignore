@@ -1,0 +1,22 @@
+# builds (src/build, gui/build, and any other build folders) and clangd's index
+build/
+build*/
+.cache/
+
+# what the tests and runs leave behind
+src/gnss_tests_*
+gmon.out
+/sim.obs
+__pycache__/
+*.pyc
+
+# too big for git: the RSP1A recordings (1.3 GB each) and the Octave test
+# signal (240 MB, made again by run_tests(true) in octave/gps/test)
+iq_samples/
+octave/gps/test/test_signal.wav
+
+# third party installers (SDRplay's API)
+*.run
+
+# packages made by packaging/make-package.sh
+/dist/
