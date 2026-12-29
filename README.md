@@ -53,7 +53,7 @@ It isn't for navigation or anything else where a wrong position could hurt someo
 | `octave/gps`, `octave/gal` | the Octave receivers it grew from |
 | `hardware/e32bridge` | an Arduino sketch that makes a LoRa board talk to Ebyte E32 radios, for the compact corrections |
 | `packaging/` | installing it |
-| `doc/` | where to get the signal specifications |
+| `doc/` | the signal specifications, and where to get the rest ([README](doc/README.md)) |
 
 The tests' positions are made-up ones or public survey marks, mostly in Auckland and Wellington.
 
@@ -63,6 +63,7 @@ GPL 3.0 or later ([LICENSE](LICENSE)), except:
 
 - `src/third_party/jfft` is [JFFT](https://github.com/jontio/JFFT), MIT.
 - `gui/icons` (but not `gui/icons/app`) is KDE's Oxygen icon theme, LGPL 3.0 or later (`gui/icons/COPYING`).
+- The PDFs in `doc/` are their publishers' ([doc/README.md](doc/README.md)).
 - `octave/gal/GNSScodegen.m` is by Daniel Pascual, Raul Onrubia, Scott Gleason, D. Akos and others, GPL 3.0.
 
 [packaging/NOTICE.md](packaging/NOTICE.md) credits the data it downloads and uses.
